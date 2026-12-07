@@ -6195,3 +6195,308 @@ dates:
       rsscom: 5
       spreakercom: 77
       transistorfm: 3
+  '2026-11-23':
+    Total: 450
+    Spam:
+      anchorfm: 10
+      aushaco: 1
+      buzzsproutcom: 12
+      castoscom: 1
+      firstoryme: 244
+      mediabooksspace: 1
+      megaphonefm: 2
+      podomaticcom: 2
+      riversidecom: 1
+      rsscom: 37
+      spreakercom: 138
+      transistorfm: 1
+  '2026-11-24':
+    Total: 533
+    Spam:
+      1000-wordscom: 21
+      anchorfm: 14
+      aushaco: 1
+      bestonlineclinicscom: 1
+      boxcarenglishcom: 1
+      buzzsproutcom: 26
+      crofm: 1
+      educationacrossthestatescom: 3
+      firstoryme: 218
+      getpeptidecouponscom: 1
+      hubhoppercom: 1
+      llmonsterdev: 1
+      megaphonefm: 2
+      musicsideprojectcom: 1
+      paolidentalorg: 1
+      podbeancom: 3
+      podigeeio: 1
+      podomaticcom: 5
+      riversidecom: 1
+      rsscom: 38
+      spreakercom: 185
+      talusopscom: 1
+      transistorfm: 2
+    Hijack:
+      spreakercom: 3
+    Malicious:
+      anchorfm: 1
+  '2026-11-25':
+    Total: 410
+    Spam:
+      3speaktv: 1
+      anchorfm: 5
+      buzzsproutcom: 20
+      firstoryme: 201
+      jellypodcom: 2
+      journalgateio: 1
+      megaphonefm: 3
+      podbeancom: 3
+      podomaticcom: 1
+      riversidecom: 1
+      rsscom: 41
+      secondesagessefr: 1
+      spreakercom: 123
+      transistorfm: 2
+    AI Slop:
+      rsscom: 5
+  '2026-11-26':
+    Total: 590
+    Spam:
+      3speaktv: 1
+      act2dayeu: 2
+      anchorfm: 9
+      aushaco: 1
+      buzzsproutcom: 19
+      firstoryme: 239
+      hubhoppercom: 1
+      jellypodcom: 2
+      megaphonefm: 1
+      podbeancom: 3
+      podomaticcom: 2
+      riversidecom: 1
+      rsscom: 27
+      secondesagessefr: 1
+      spreakercom: 249
+      transistorfm: 1
+      vinacylindercom: 1
+    Hijack:
+      rsscom: 1
+      spreakercom: 29
+  '2026-11-27':
+    Total: 412
+    Spam:
+      anchorfm: 13
+      buzzsproutcom: 12
+      coatssccom: 1
+      firstoryme: 137
+      handmadewritingcom: 1
+      hubhoppercom: 1
+      megaphonefm: 5
+      podbeancom: 1
+      podomaticcom: 2
+      riversidecom: 1
+      rsscom: 35
+      spreakercom: 195
+      stafftimetrackerorg: 1
+      transistorfm: 3
+    Hijack:
+      spreakercom: 4
+  '2026-11-28':
+    Total: 140
+    Spam:
+      anchorfm: 9
+      buzzsproutcom: 13
+      educationacrossthestatescom: 1
+      firstoryme: 2
+      milestopasscom: 4
+      podomaticcom: 4
+      riversidecom: 1
+      rsscom: 16
+      spreakercom: 86
+      sueltoes: 1
+      thewordunpackedcom: 2
+      transistorfm: 1
+  '2026-11-29':
+    Total: 208
+    Spam:
+      anchorfm: 12
+      aushaco: 1
+      basketballcoachpodcastcom: 1
+      buzzsproutcom: 5
+      fastcastai: 12
+      firstoryme: 1
+      goodlearnerprojectcom: 1
+      jellypodcom: 1
+      lingoloreapp: 1
+      megaphonefm: 2
+      msfpodcastcom: 1
+      omnyfm: 1
+      podbeancom: 1
+      podcasthealthcom: 5
+      podigeeio: 1
+      podomaticcom: 2
+      reproduciblestream: 1
+      riversidecom: 2
+      rsscom: 8
+      spreakercom: 143
+      spudlaborg: 2
+      transistorfm: 2
+    AI Slop: {}
+    Hijack:
+      spreakercom: 2
+  '2026-11-30':
+    Total: 410
+    Spam:
+      anchorfm: 32
+      aushaco: 2
+      buzzsproutcom: 13
+      fastcastai: 1
+      firstoryme: 163
+      gocleanportapottyrentaldallascom: 1
+      lingoloreapp: 1
+      podigeeio: 1
+      podomaticcom: 2
+      rsscom: 13
+      spreakercom: 169
+      torranceregenerativemedicinecom: 1
+      transistorfm: 7
+      usgovexplainedorg: 1
+    AI Slop:
+      anchorfm: 1
+    Hijack:
+      spreakercom: 2
+  '2026-12-01':
+    Total: 341
+    Spam:
+      anchorfm: 17
+      buzzsproutcom: 19
+      firstoryme: 94
+      lingoloreapp: 2
+      megaphonefm: 2
+      museai: 1
+      podigeeio: 1
+      podomaticcom: 2
+      riversidecom: 1
+      rsscom: 19
+      spreakercom: 176
+      transistorfm: 1
+    AI Slop:
+      fastcastai: 5
+    Hijack:
+      spreakercom: 1
+  '2026-12-02':
+    Total: 358
+    Spam:
+      anchorfm: 16
+      buzzsproutcom: 20
+      fastcastai: 3
+      firstoryme: 6
+      jellypodcom: 2
+      megaphonefm: 5
+      museai: 3
+      podbeancom: 1
+      podigeeio: 7
+      podomaticcom: 5
+      riversidecom: 1
+      rsscom: 37
+      secondesagessefr: 1
+      soilcastde: 1
+      spreakercom: 215
+      thisnewsroomcom: 10
+      transistorfm: 5
+    Hijack:
+      spreakercom: 3
+    AI Slop:
+      fastcastai: 16
+      rsscom: 1
+  '2026-12-03':
+    Total: 680
+    Spam:
+      adtechnobscom: 1
+      anchorfm: 77
+      beantownmvcom: 1
+      buzzsproutcom: 36
+      crosstalkmarketscom: 1
+      fastcastai: 9
+      firstoryme: 141
+      hubhoppercom: 2
+      megaphonefm: 6
+      ngocbaomediacom: 5
+      podbeancom: 2
+      podigeeio: 1
+      podomaticcom: 1
+      riversidecom: 1
+      rsscom: 39
+      southernpropertyshopcom: 1
+      spreakercom: 343
+      transistorfm: 1
+    Hijack:
+      spreakercom: 4
+    Malicious:
+      podbeancom: 1
+    AI Slop:
+      fastcastai: 7
+  '2026-12-04':
+    Total: 443
+    Spam:
+      3speaktv: 1
+      amithebubblecom: 1
+      anchorfm: 22
+      apalafr: 1
+      aushaco: 2
+      bridgevidcom: 1
+      buzzsproutcom: 24
+      cleanflowportapottyprioritycom: 1
+      eliofundingcom: 1
+      fastcastai: 5
+      firstoryme: 229
+      jellypodcom: 1
+      megaphonefm: 5
+      podbeancom: 1
+      podigeeio: 1
+      podomaticcom: 3
+      promptphotoai: 1
+      rsscom: 24
+      spreakercom: 113
+      transistorfm: 2
+    AI Slop:
+      rsscom: 3
+    Hijack:
+      spreakercom: 1
+  '2026-12-05':
+    Total: 202
+    Spam:
+      anchorfm: 21
+      aushaco: 1
+      buzzsproutcom: 14
+      fastcastai: 3
+      firstoryme: 61
+      gayashevillecom: 1
+      ivankotoveu: 1
+      megaphonefm: 3
+      podbeancom: 1
+      podcastdigitalzenuk: 1
+      podomaticcom: 1
+      riversidecom: 1
+      rsscom: 20
+      spreakercom: 71
+      walkingpointsfm: 1
+      youbestpracticecom: 1
+  '2026-12-06':
+    Total: 208
+    Spam:
+      anchorfm: 19
+      arthistoryminutecom: 1
+      aurenlmcom: 1
+      buzzsproutcom: 13
+      fabashelfcom: 3
+      fastcastai: 4
+      firstoryme: 63
+      ghamiamicom: 1
+      megaphonefm: 4
+      museai: 3
+      podbeancom: 2
+      riversidecom: 2
+      rsscom: 8
+      spreakercom: 83
+      thisnewsroomcom: 1
