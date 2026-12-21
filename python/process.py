@@ -109,7 +109,12 @@ def reasonResolver(reason):
 
 def renderSlugFromUrl(url):
   result = None
+
+  if not re.search(r"^http(s)\x3a\x2f\x2f([a-z0-9\x2d]{1,})\x2e([a-z]{2,14})", url, re.IGNORECASE):
+    return result
+
   data = url
+
   data = re.sub(r"^http(s)?\x3a\x2f\x2f", "", data, flags=re.IGNORECASE)
   data = re.sub(r"\x2f.*$", "", data, flags=re.IGNORECASE)
   parts = re.split(r"\x2e", data, flags=re.IGNORECASE)
@@ -171,20 +176,32 @@ def renderSlugFromUrl(url):
     'xyz',
   ]
 
+  wtfSLDs = [
+    'co',
+  ]
+
   wtfTLDs = [
     'br',
     'in',
     'mx',
     'pe',
     'uk',
+    'nz',
+    'au',
   ]
 
 
+  #print(f"{data} -> {len(parts)}")
   if parts[0] in tldList and (len(parts) == 2):
     result = f"{parts[1]}{parts[0]}"
   else:
-    if parts[0] in wtfTLDs:
+    if(len(parts) >= 3 and parts[0] in wtfTLDs and parts[1] in wtfSLDs):
       result = f"{parts[2]}{parts[1]}{parts[0]}"
+    else:
+      result = f"{parts[1]}{parts[0]}"
+
+    #if parts[0] in wtfTLDs:
+    #  result = f"{parts[2]}{parts[1]}{parts[0]}"
 
   return result
 
